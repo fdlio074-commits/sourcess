@@ -1,0 +1,19 @@
+{
+  "sourceName": "SoloLatino",
+  "iconUrl": "https://sololatino.net/favicon.ico",
+  "author": {
+    "name": "Fdlio",
+    "icon": "https://avatars.githubusercontent.com/fdlio074-commits"
+  },
+  "version": "1.0.0",
+  "language": "Spanish (Latino)",
+  "streamType": "HLS",
+  "quality": "Auto",
+  "baseUrl": "https://sololatino.net",
+  "searchBaseUrl": "https://sololatino.net/buscar?q=%s",
+  "scriptUrl": "URL_DE_TU_JS",
+  "asyncJS": false,
+  "streamAsyncJS": true,
+  "softsub": false,
+  "type": "anime"
+}
